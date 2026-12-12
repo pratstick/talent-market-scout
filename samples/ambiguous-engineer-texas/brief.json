@@ -1,0 +1,900 @@
+{
+  "role": "Mechanical Engineer",
+  "location": "Texas",
+  "summary": "The talent market for Mechanical Engineer in Texas is competitive with 60 relevant postings found in Texas from the last 30 days and 32 named employers hiring. Median annual pay is USD 166,250 based on 7 postings, while pay is disclosed in 7 of 60 postings.",
+  "insights": [
+    {
+      "topic": "demand",
+      "finding": "There are 60 relevant postings found in Texas from the last 30 days, showing active market demand.",
+      "evidence": "60 relevant postings found in Texas from the last 30 days.",
+      "confidence": "High",
+      "postings_behind_it": 60,
+      "posting_ids": [
+        "jobspipe:4730201",
+        "jobspipe:4726686",
+        "jobspipe:careers-exponent:2808",
+        "jobspipe:8980220002",
+        "jobspipe:abe3c637-36ff-42c1-9d6a-58d528cd1fbc",
+        "jobspipe:b937827c-80f1-4968-a05b-4f2c763e58be",
+        "jobspipe:jobs.delekus.com:1457345800",
+        "jobspipe:8976668002",
+        "jobspipe:8976656002",
+        "jobspipe:8974250002",
+        "jobspipe:5300638007",
+        "jobspipe:uscareers-lennox:55848",
+        "jobspipe:3238595",
+        "jobspipe:4709340",
+        "jobspipe:8ddcc4c9-1708-43ac-89e1-11b072e187f4",
+        "jobspipe:northmark:/job/Dallas-TX/Sr-Mechanical-Engineer---Turbines--HRSG----BOP-Thermal-Engineer--PE-_R13475-1",
+        "jobspipe:northmark:/job/Dallas-TX/Sr-Mechanical-Engineer---FEA-and-Thermal-Systems-Analysis--CFD-_R13469-1",
+        "jobspipe:northmark:/job/Dallas-TX/Sr-Mechanical-Engineer---Process-and-Piping--PE-_R13474-1",
+        "jobspipe:hargroveepc:/job/Pasadena-TX/Senior-Mechanical-Engineer_2026-001390",
+        "jobspipe:4529370009",
+        "jobspipe:8966782002",
+        "jobspipe:8966771002",
+        "jobspipe:11e42c0d-827e-4243-a8f1-96e3365a5c94",
+        "jobspipe:b8548ee7-80dd-4590-8965-554d7cf80796",
+        "jobspipe:90fceba7-4029-42e4-9e3c-cd8796f31087",
+        "jobspipe:e641d9b4-e30d-479d-a819-987d195b8cca",
+        "jobspipe:southland:/job/San-Antonio-TX/Senior-Mechanical-Design-Engineer_R-1004402",
+        "jobspipe:southland:/job/Waco-TX/Sr-Mechanical-Design-Engineer_R-1004890-1",
+        "jobspipe:d251bed3-f0eb-4b6f-982c-16a34953219a",
+        "jobspipe:xenergy:/job/Houston-TX/Mechanical-Design-Engineer_R101443",
+        "jobspipe:8966766002",
+        "jobspipe:8966759002",
+        "jobspipe:8966753002",
+        "jobspipe:8966394002",
+        "jobspipe:8966392002",
+        "jobspipe:8966138002",
+        "jobspipe:fb8095f1-4a3d-4801-9739-5dda4a85c1db",
+        "jobspipe:careers.bv.com:1433635133",
+        "jobspipe:utaustin:/job/AUSTIN-TX/Thermal-Mechanical-Modeling-Engineer_R_00043841",
+        "jobspipe:fa-evax-saasfaprod1.fa.ocs:171875",
+        "jobspipe:6266320004",
+        "jobspipe:4515514009",
+        "jobspipe:4515503009",
+        "jobspipe:careers2-quanta:22076",
+        "jobspipe:careers2-quanta:21119",
+        "jobspipe:careers2-quanta:21086",
+        "jobspipe:careers2-quanta:22081",
+        "jobspipe:ebcs.fa.em2:45891",
+        "jobspipe:ebcs.fa.em2:45890",
+        "jobspipe:hbbq.fa.us2:5030",
+        "jobspipe:4674374",
+        "jobspipe:southland:/job/Corpus-Christi-TX/Senior-Design-Engineer--Mechanical_R-2000175",
+        "jobspipe:southland:/job/Haltom-City-TX/Design-Engineer-I---Mechanical_R-2000122",
+        "jobspipe:esab:/job/Denton-Texas-USA/Design-Engineer_R0026768",
+        "jobspipe:careers.bv.com:1449602433",
+        "jobspipe:jobs-offshore.hanwhaocean.com:1441294700",
+        "jobspipe:744000161888129",
+        "jobspipe:744000161594109",
+        "jobspipe:4666109",
+        "jobspipe:744000161317256"
+      ]
+    },
+    {
+      "topic": "recency",
+      "finding": "Since 14 of 60 (23%) were posted in the last 7 days and the median ad is 10 days old, fresh listings continue to enter the market.",
+      "evidence": "14 of 60 (23%) were posted in the last 7 days; the median ad is 10 days old.",
+      "confidence": "High",
+      "postings_behind_it": 60,
+      "posting_ids": [
+        "jobspipe:4730201",
+        "jobspipe:4726686",
+        "jobspipe:careers-exponent:2808",
+        "jobspipe:8980220002",
+        "jobspipe:abe3c637-36ff-42c1-9d6a-58d528cd1fbc",
+        "jobspipe:b937827c-80f1-4968-a05b-4f2c763e58be",
+        "jobspipe:jobs.delekus.com:1457345800",
+        "jobspipe:8976668002",
+        "jobspipe:8976656002",
+        "jobspipe:8974250002",
+        "jobspipe:5300638007",
+        "jobspipe:uscareers-lennox:55848",
+        "jobspipe:3238595",
+        "jobspipe:4709340",
+        "jobspipe:8ddcc4c9-1708-43ac-89e1-11b072e187f4",
+        "jobspipe:northmark:/job/Dallas-TX/Sr-Mechanical-Engineer---Turbines--HRSG----BOP-Thermal-Engineer--PE-_R13475-1",
+        "jobspipe:northmark:/job/Dallas-TX/Sr-Mechanical-Engineer---FEA-and-Thermal-Systems-Analysis--CFD-_R13469-1",
+        "jobspipe:northmark:/job/Dallas-TX/Sr-Mechanical-Engineer---Process-and-Piping--PE-_R13474-1",
+        "jobspipe:hargroveepc:/job/Pasadena-TX/Senior-Mechanical-Engineer_2026-001390",
+        "jobspipe:4529370009",
+        "jobspipe:8966782002",
+        "jobspipe:8966771002",
+        "jobspipe:11e42c0d-827e-4243-a8f1-96e3365a5c94",
+        "jobspipe:b8548ee7-80dd-4590-8965-554d7cf80796",
+        "jobspipe:90fceba7-4029-42e4-9e3c-cd8796f31087",
+        "jobspipe:e641d9b4-e30d-479d-a819-987d195b8cca",
+        "jobspipe:southland:/job/San-Antonio-TX/Senior-Mechanical-Design-Engineer_R-1004402",
+        "jobspipe:southland:/job/Waco-TX/Sr-Mechanical-Design-Engineer_R-1004890-1",
+        "jobspipe:d251bed3-f0eb-4b6f-982c-16a34953219a",
+        "jobspipe:xenergy:/job/Houston-TX/Mechanical-Design-Engineer_R101443",
+        "jobspipe:8966766002",
+        "jobspipe:8966759002",
+        "jobspipe:8966753002",
+        "jobspipe:8966394002",
+        "jobspipe:8966392002",
+        "jobspipe:8966138002",
+        "jobspipe:fb8095f1-4a3d-4801-9739-5dda4a85c1db",
+        "jobspipe:careers.bv.com:1433635133",
+        "jobspipe:utaustin:/job/AUSTIN-TX/Thermal-Mechanical-Modeling-Engineer_R_00043841",
+        "jobspipe:fa-evax-saasfaprod1.fa.ocs:171875",
+        "jobspipe:6266320004",
+        "jobspipe:4515514009",
+        "jobspipe:4515503009",
+        "jobspipe:careers2-quanta:22076",
+        "jobspipe:careers2-quanta:21119",
+        "jobspipe:careers2-quanta:21086",
+        "jobspipe:careers2-quanta:22081",
+        "jobspipe:ebcs.fa.em2:45891",
+        "jobspipe:ebcs.fa.em2:45890",
+        "jobspipe:hbbq.fa.us2:5030",
+        "jobspipe:4674374",
+        "jobspipe:southland:/job/Corpus-Christi-TX/Senior-Design-Engineer--Mechanical_R-2000175",
+        "jobspipe:southland:/job/Haltom-City-TX/Design-Engineer-I---Mechanical_R-2000122",
+        "jobspipe:esab:/job/Denton-Texas-USA/Design-Engineer_R0026768",
+        "jobspipe:careers.bv.com:1449602433",
+        "jobspipe:jobs-offshore.hanwhaocean.com:1441294700",
+        "jobspipe:744000161888129",
+        "jobspipe:744000161594109",
+        "jobspipe:4666109",
+        "jobspipe:744000161317256"
+      ]
+    },
+    {
+      "topic": "employers",
+      "finding": "With 32 named employers hiring and top posters including SpaceX (12) and OmniOn Power Inc. (4), you will compete with multiple active organizations.",
+      "evidence": "32 named employers are hiring. Most ads: SpaceX (12), OmniOn Power Inc. (4), Southland Industries - Central (4), Quanta Power Solutions, LLC (4), NorthMark Compute and Cloud LLC (3).",
+      "confidence": "High",
+      "postings_behind_it": 60,
+      "posting_ids": [
+        "jobspipe:4730201",
+        "jobspipe:4726686",
+        "jobspipe:careers-exponent:2808",
+        "jobspipe:8980220002",
+        "jobspipe:abe3c637-36ff-42c1-9d6a-58d528cd1fbc",
+        "jobspipe:b937827c-80f1-4968-a05b-4f2c763e58be",
+        "jobspipe:jobs.delekus.com:1457345800",
+        "jobspipe:8976668002",
+        "jobspipe:8976656002",
+        "jobspipe:8974250002",
+        "jobspipe:5300638007",
+        "jobspipe:uscareers-lennox:55848",
+        "jobspipe:3238595",
+        "jobspipe:4709340",
+        "jobspipe:8ddcc4c9-1708-43ac-89e1-11b072e187f4",
+        "jobspipe:northmark:/job/Dallas-TX/Sr-Mechanical-Engineer---Turbines--HRSG----BOP-Thermal-Engineer--PE-_R13475-1",
+        "jobspipe:northmark:/job/Dallas-TX/Sr-Mechanical-Engineer---FEA-and-Thermal-Systems-Analysis--CFD-_R13469-1",
+        "jobspipe:northmark:/job/Dallas-TX/Sr-Mechanical-Engineer---Process-and-Piping--PE-_R13474-1",
+        "jobspipe:hargroveepc:/job/Pasadena-TX/Senior-Mechanical-Engineer_2026-001390",
+        "jobspipe:4529370009",
+        "jobspipe:8966782002",
+        "jobspipe:8966771002",
+        "jobspipe:11e42c0d-827e-4243-a8f1-96e3365a5c94",
+        "jobspipe:b8548ee7-80dd-4590-8965-554d7cf80796",
+        "jobspipe:90fceba7-4029-42e4-9e3c-cd8796f31087",
+        "jobspipe:e641d9b4-e30d-479d-a819-987d195b8cca",
+        "jobspipe:southland:/job/San-Antonio-TX/Senior-Mechanical-Design-Engineer_R-1004402",
+        "jobspipe:southland:/job/Waco-TX/Sr-Mechanical-Design-Engineer_R-1004890-1",
+        "jobspipe:d251bed3-f0eb-4b6f-982c-16a34953219a",
+        "jobspipe:xenergy:/job/Houston-TX/Mechanical-Design-Engineer_R101443",
+        "jobspipe:8966766002",
+        "jobspipe:8966759002",
+        "jobspipe:8966753002",
+        "jobspipe:8966394002",
+        "jobspipe:8966392002",
+        "jobspipe:8966138002",
+        "jobspipe:fb8095f1-4a3d-4801-9739-5dda4a85c1db",
+        "jobspipe:careers.bv.com:1433635133",
+        "jobspipe:utaustin:/job/AUSTIN-TX/Thermal-Mechanical-Modeling-Engineer_R_00043841",
+        "jobspipe:fa-evax-saasfaprod1.fa.ocs:171875",
+        "jobspipe:6266320004",
+        "jobspipe:4515514009",
+        "jobspipe:4515503009",
+        "jobspipe:careers2-quanta:22076",
+        "jobspipe:careers2-quanta:21119",
+        "jobspipe:careers2-quanta:21086",
+        "jobspipe:careers2-quanta:22081",
+        "jobspipe:ebcs.fa.em2:45891",
+        "jobspipe:ebcs.fa.em2:45890",
+        "jobspipe:hbbq.fa.us2:5030",
+        "jobspipe:4674374",
+        "jobspipe:southland:/job/Corpus-Christi-TX/Senior-Design-Engineer--Mechanical_R-2000175",
+        "jobspipe:southland:/job/Haltom-City-TX/Design-Engineer-I---Mechanical_R-2000122",
+        "jobspipe:esab:/job/Denton-Texas-USA/Design-Engineer_R0026768",
+        "jobspipe:careers.bv.com:1449602433",
+        "jobspipe:jobs-offshore.hanwhaocean.com:1441294700",
+        "jobspipe:744000161888129",
+        "jobspipe:744000161594109",
+        "jobspipe:4666109",
+        "jobspipe:744000161317256"
+      ]
+    },
+    {
+      "topic": "pay_disclosure",
+      "finding": "Only 7 of 60 (12%) postings disclose pay (with 7 of those usable), indicating that ads hide pay so you will need an alternative source for the going rate.",
+      "evidence": "7 of 60 (12%) postings disclose pay; 7 of those are usable.",
+      "confidence": "High",
+      "postings_behind_it": 60,
+      "posting_ids": [
+        "jobspipe:4730201",
+        "jobspipe:4726686",
+        "jobspipe:careers-exponent:2808",
+        "jobspipe:8980220002",
+        "jobspipe:abe3c637-36ff-42c1-9d6a-58d528cd1fbc",
+        "jobspipe:b937827c-80f1-4968-a05b-4f2c763e58be",
+        "jobspipe:jobs.delekus.com:1457345800",
+        "jobspipe:8976668002",
+        "jobspipe:8976656002",
+        "jobspipe:8974250002",
+        "jobspipe:5300638007",
+        "jobspipe:uscareers-lennox:55848",
+        "jobspipe:3238595",
+        "jobspipe:4709340",
+        "jobspipe:8ddcc4c9-1708-43ac-89e1-11b072e187f4",
+        "jobspipe:northmark:/job/Dallas-TX/Sr-Mechanical-Engineer---Turbines--HRSG----BOP-Thermal-Engineer--PE-_R13475-1",
+        "jobspipe:northmark:/job/Dallas-TX/Sr-Mechanical-Engineer---FEA-and-Thermal-Systems-Analysis--CFD-_R13469-1",
+        "jobspipe:northmark:/job/Dallas-TX/Sr-Mechanical-Engineer---Process-and-Piping--PE-_R13474-1",
+        "jobspipe:hargroveepc:/job/Pasadena-TX/Senior-Mechanical-Engineer_2026-001390",
+        "jobspipe:4529370009",
+        "jobspipe:8966782002",
+        "jobspipe:8966771002",
+        "jobspipe:11e42c0d-827e-4243-a8f1-96e3365a5c94",
+        "jobspipe:b8548ee7-80dd-4590-8965-554d7cf80796",
+        "jobspipe:90fceba7-4029-42e4-9e3c-cd8796f31087",
+        "jobspipe:e641d9b4-e30d-479d-a819-987d195b8cca",
+        "jobspipe:southland:/job/San-Antonio-TX/Senior-Mechanical-Design-Engineer_R-1004402",
+        "jobspipe:southland:/job/Waco-TX/Sr-Mechanical-Design-Engineer_R-1004890-1",
+        "jobspipe:d251bed3-f0eb-4b6f-982c-16a34953219a",
+        "jobspipe:xenergy:/job/Houston-TX/Mechanical-Design-Engineer_R101443",
+        "jobspipe:8966766002",
+        "jobspipe:8966759002",
+        "jobspipe:8966753002",
+        "jobspipe:8966394002",
+        "jobspipe:8966392002",
+        "jobspipe:8966138002",
+        "jobspipe:fb8095f1-4a3d-4801-9739-5dda4a85c1db",
+        "jobspipe:careers.bv.com:1433635133",
+        "jobspipe:utaustin:/job/AUSTIN-TX/Thermal-Mechanical-Modeling-Engineer_R_00043841",
+        "jobspipe:fa-evax-saasfaprod1.fa.ocs:171875",
+        "jobspipe:6266320004",
+        "jobspipe:4515514009",
+        "jobspipe:4515503009",
+        "jobspipe:careers2-quanta:22076",
+        "jobspipe:careers2-quanta:21119",
+        "jobspipe:careers2-quanta:21086",
+        "jobspipe:careers2-quanta:22081",
+        "jobspipe:ebcs.fa.em2:45891",
+        "jobspipe:ebcs.fa.em2:45890",
+        "jobspipe:hbbq.fa.us2:5030",
+        "jobspipe:4674374",
+        "jobspipe:southland:/job/Corpus-Christi-TX/Senior-Design-Engineer--Mechanical_R-2000175",
+        "jobspipe:southland:/job/Haltom-City-TX/Design-Engineer-I---Mechanical_R-2000122",
+        "jobspipe:esab:/job/Denton-Texas-USA/Design-Engineer_R0026768",
+        "jobspipe:careers.bv.com:1449602433",
+        "jobspipe:jobs-offshore.hanwhaocean.com:1441294700",
+        "jobspipe:744000161888129",
+        "jobspipe:744000161594109",
+        "jobspipe:4666109",
+        "jobspipe:744000161317256"
+      ]
+    },
+    {
+      "topic": "pay_level",
+      "finding": "Directional only: Median annual pay is USD 166,250, with the middle 50% between USD 100,738 and USD 168,778, based on 7 postings.",
+      "evidence": "Median annual pay is USD 166,250, with the middle 50% between USD 100,738 and USD 168,778, based on 7 postings.",
+      "confidence": "Low",
+      "postings_behind_it": 7,
+      "posting_ids": [
+        "jobspipe:uscareers-lennox:55848",
+        "jobspipe:d251bed3-f0eb-4b6f-982c-16a34953219a",
+        "jobspipe:xenergy:/job/Houston-TX/Mechanical-Design-Engineer_R101443",
+        "jobspipe:careers.bv.com:1433635133",
+        "jobspipe:ebcs.fa.em2:45891",
+        "jobspipe:ebcs.fa.em2:45890",
+        "jobspipe:careers.bv.com:1449602433"
+      ]
+    },
+    {
+      "topic": "skills",
+      "finding": "CAD leads with 27 mentions ahead of Professional Engineer (18) and GD&T (16), so feature these key requirements prominently in your ad.",
+      "evidence": "Most-requested skills, by postings naming them: CAD (27), Professional Engineer (18), GD&T (16), FEA (12), Siemens NX (12), ASME (10), SolidWorks (8), Revit (8), Python (6), ANSYS (6). Read from 60 full job descriptions.",
+      "confidence": "High",
+      "postings_behind_it": 51,
+      "posting_ids": [
+        "jobspipe:4730201",
+        "jobspipe:4726686",
+        "jobspipe:careers-exponent:2808",
+        "jobspipe:abe3c637-36ff-42c1-9d6a-58d528cd1fbc",
+        "jobspipe:b937827c-80f1-4968-a05b-4f2c763e58be",
+        "jobspipe:jobs.delekus.com:1457345800",
+        "jobspipe:8976668002",
+        "jobspipe:8976656002",
+        "jobspipe:8974250002",
+        "jobspipe:5300638007",
+        "jobspipe:uscareers-lennox:55848",
+        "jobspipe:8ddcc4c9-1708-43ac-89e1-11b072e187f4",
+        "jobspipe:northmark:/job/Dallas-TX/Sr-Mechanical-Engineer---Turbines--HRSG----BOP-Thermal-Engineer--PE-_R13475-1",
+        "jobspipe:northmark:/job/Dallas-TX/Sr-Mechanical-Engineer---FEA-and-Thermal-Systems-Analysis--CFD-_R13469-1",
+        "jobspipe:northmark:/job/Dallas-TX/Sr-Mechanical-Engineer---Process-and-Piping--PE-_R13474-1",
+        "jobspipe:hargroveepc:/job/Pasadena-TX/Senior-Mechanical-Engineer_2026-001390",
+        "jobspipe:8966782002",
+        "jobspipe:8966771002",
+        "jobspipe:11e42c0d-827e-4243-a8f1-96e3365a5c94",
+        "jobspipe:b8548ee7-80dd-4590-8965-554d7cf80796",
+        "jobspipe:90fceba7-4029-42e4-9e3c-cd8796f31087",
+        "jobspipe:e641d9b4-e30d-479d-a819-987d195b8cca",
+        "jobspipe:southland:/job/San-Antonio-TX/Senior-Mechanical-Design-Engineer_R-1004402",
+        "jobspipe:southland:/job/Waco-TX/Sr-Mechanical-Design-Engineer_R-1004890-1",
+        "jobspipe:d251bed3-f0eb-4b6f-982c-16a34953219a",
+        "jobspipe:xenergy:/job/Houston-TX/Mechanical-Design-Engineer_R101443",
+        "jobspipe:8966766002",
+        "jobspipe:8966759002",
+        "jobspipe:8966753002",
+        "jobspipe:8966394002",
+        "jobspipe:8966392002",
+        "jobspipe:8966138002",
+        "jobspipe:fb8095f1-4a3d-4801-9739-5dda4a85c1db",
+        "jobspipe:utaustin:/job/AUSTIN-TX/Thermal-Mechanical-Modeling-Engineer_R_00043841",
+        "jobspipe:6266320004",
+        "jobspipe:4515514009",
+        "jobspipe:4515503009",
+        "jobspipe:careers2-quanta:22076",
+        "jobspipe:careers2-quanta:21119",
+        "jobspipe:careers2-quanta:21086",
+        "jobspipe:careers2-quanta:22081",
+        "jobspipe:ebcs.fa.em2:45891",
+        "jobspipe:ebcs.fa.em2:45890",
+        "jobspipe:southland:/job/Corpus-Christi-TX/Senior-Design-Engineer--Mechanical_R-2000175",
+        "jobspipe:southland:/job/Haltom-City-TX/Design-Engineer-I---Mechanical_R-2000122",
+        "jobspipe:esab:/job/Denton-Texas-USA/Design-Engineer_R0026768",
+        "jobspipe:careers.bv.com:1449602433",
+        "jobspipe:jobs-offshore.hanwhaocean.com:1441294700",
+        "jobspipe:744000161888129",
+        "jobspipe:744000161594109",
+        "jobspipe:744000161317256"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Mechanical Engineer",
+    "salary_band": {
+      "currency": "USD",
+      "minimum": 100738,
+      "maximum": 168778,
+      "period": "year",
+      "based_on_postings": 7,
+      "confidence": "Low"
+    },
+    "lead_skills": [
+      "CAD",
+      "Professional Engineer",
+      "GD&T",
+      "FEA",
+      "Siemens NX",
+      "ASME"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "32 employers are advertising for the same profile in Texas.",
+  "run_notes": {
+    "clarifications": [
+      {
+        "question": "What type of engineering role are you looking for? (e.g., Software Engineer, Civil Engineer, Mechanical Engineer)",
+        "answer": "Mechanical engineer"
+      },
+      {
+        "question": "Did you mean the whole state of Texas, or a specific city like Austin or Houston?",
+        "answer": "The whole state of Texas"
+      }
+    ],
+    "fetched": 110,
+    "relevant": 60,
+    "analysed": 60,
+    "searches": [
+      {
+        "attempt": 1,
+        "args": {
+          "country": "us",
+          "where": "Texas",
+          "max_days_old": 30,
+          "title": "Mechanical Engineer"
+        },
+        "returned": 25,
+        "total_available": 57,
+        "error": null
+      },
+      {
+        "attempt": 1,
+        "args": {
+          "country": "us",
+          "title": "Design Engineer",
+          "max_days_old": 30,
+          "where": "Texas"
+        },
+        "returned": 25,
+        "total_available": 68,
+        "error": null
+      },
+      {
+        "attempt": 1,
+        "args": {
+          "max_days_old": 30,
+          "country": "us",
+          "title": "Mechanical Design Engineer",
+          "where": "Texas"
+        },
+        "returned": 8,
+        "total_available": 8,
+        "error": null
+      },
+      {
+        "attempt": 1,
+        "args": {
+          "country": "us",
+          "title": "Mechanical Engineer",
+          "where": "Texas",
+          "page": 2,
+          "max_days_old": 30
+        },
+        "returned": 25,
+        "total_available": 57,
+        "error": null
+      },
+      {
+        "attempt": 1,
+        "args": {
+          "max_days_old": 30,
+          "country": "us",
+          "page": 2,
+          "where": "Texas",
+          "title": "Design Engineer"
+        },
+        "returned": 25,
+        "total_available": 68,
+        "error": null
+      },
+      {
+        "attempt": 1,
+        "args": {
+          "country": "us",
+          "title": "Mechanical Engineer",
+          "where": "Texas",
+          "max_days_old": 30,
+          "page": 3
+        },
+        "returned": 7,
+        "total_available": 57,
+        "error": null
+      }
+    ],
+    "assumptions": [],
+    "limitations": [
+      "Counts cover one source (JobsPipe, employer career sites only), not every job ad in the market.",
+      "Job ads show employer demand, not how many candidates exist, so the outlook is a proxy."
+    ],
+    "source": "JobsPipe, employer career sites only"
+  },
+  "evidence": [
+    {
+      "id": "jobspipe:4730201",
+      "title": "Mechanical Engineer",
+      "company": "Enchanted Rock Management LLC",
+      "location": "Hyperion",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730201"
+    },
+    {
+      "id": "jobspipe:4726686",
+      "title": "Mechanical Engineer I",
+      "company": "Knight Aerospace Careers",
+      "location": "Main Office",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4726686"
+    },
+    {
+      "id": "jobspipe:careers-exponent:2808",
+      "title": "Associate-Level Mechanical Engineer/ Metallurgical Engineer (Ph.D.)",
+      "company": "Exponent",
+      "location": "Houston, TX, US",
+      "url": "https://careers-exponent.icims.com/jobs/2808/associate-level-mechanical-engineer--metallurgical-engineer-%28ph.d.%29/job"
+    },
+    {
+      "id": "jobspipe:8980220002",
+      "title": "Mechanical Engineer, Fluids Systems (Supercomputer)",
+      "company": "SpaceX",
+      "location": "Starbase, TX",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8980220002?gh_jid=8980220002"
+    },
+    {
+      "id": "jobspipe:abe3c637-36ff-42c1-9d6a-58d528cd1fbc",
+      "title": "Senior Mechanical Engineer - Power Electronics",
+      "company": "OmniOn Power Inc.",
+      "location": "Plano, Texas, United States",
+      "url": "https://jobs.workable.com/view/ne6bxDk12VHdbPAPibXbrj/senior-mechanical-engineer---power-electronics-in-plano-at-omnion-power-inc."
+    },
+    {
+      "id": "jobspipe:b937827c-80f1-4968-a05b-4f2c763e58be",
+      "title": "Senior Mechanical Engineer",
+      "company": "OmniOn Power Inc.",
+      "location": "Plano, Texas, United States",
+      "url": "https://jobs.workable.com/view/oSxgDzbz7m26FY8LVFhSxy/senior-mechanical-engineer-in-plano-at-omnion-power-inc."
+    },
+    {
+      "id": "jobspipe:jobs.delekus.com:1457345800",
+      "title": "Mechanical Engineer",
+      "company": "Delek US",
+      "location": "Big Spring, TX, US",
+      "url": "https://jobs.delekus.com/job/Big-Spring-Mechanical-Engineer-TX-79720/1457345800/"
+    },
+    {
+      "id": "jobspipe:8976668002",
+      "title": "Sr. Mechanical Engineer, Optomechanical & Networking (Starmind)",
+      "company": "SpaceX",
+      "location": "Bastrop, TX",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8976668002?gh_jid=8976668002"
+    },
+    {
+      "id": "jobspipe:8976656002",
+      "title": "Mechanical Engineer, Optomechanical & Networking (Starmind)",
+      "company": "SpaceX",
+      "location": "Bastrop, TX",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8976656002?gh_jid=8976656002"
+    },
+    {
+      "id": "jobspipe:8974250002",
+      "title": "Sr. Mechanical Engineer, Hardware Reliability",
+      "company": "SpaceX",
+      "location": "Bastrop, TX",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8974250002?gh_jid=8974250002"
+    },
+    {
+      "id": "jobspipe:5300638007",
+      "title": "Senior Mechanical Engineer – Structural Analysis (Fans & Rotating Equipment)",
+      "company": "Infinitum",
+      "location": "Austin, TX",
+      "url": "https://job-boards.greenhouse.io/infinitumelectric/jobs/5300638007"
+    },
+    {
+      "id": "jobspipe:uscareers-lennox:55848",
+      "title": "Mechanical Engineer II",
+      "company": "Lennox International",
+      "location": "Carrollton, TX, US",
+      "url": "https://uscareers-lennox.icims.com/jobs/55848/mechanical-engineer-ii/job"
+    },
+    {
+      "id": "jobspipe:3238595",
+      "title": "Senior Mechanical Engineer /PM",
+      "company": "Cleary Zimmermann Engineers",
+      "location": "CZ - Austin",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3238595"
+    },
+    {
+      "id": "jobspipe:4709340",
+      "title": "Senior Mechanical Engineer /PM",
+      "company": "Cleary Zimmermann Engineers",
+      "location": "CZ - Bryan/College Station",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709340"
+    },
+    {
+      "id": "jobspipe:8ddcc4c9-1708-43ac-89e1-11b072e187f4",
+      "title": "Mechanical Engineer",
+      "company": "Ambrosia Energy",
+      "location": "Austin, TX",
+      "url": "https://jobs.ashbyhq.com/Ambrosia-Energy/8ddcc4c9-1708-43ac-89e1-11b072e187f4"
+    },
+    {
+      "id": "jobspipe:northmark:/job/Dallas-TX/Sr-Mechanical-Engineer---Turbines--HRSG----BOP-Thermal-Engineer--PE-_R13475-1",
+      "title": "Sr. Mechanical Engineer, Process and Piping",
+      "company": "NorthMark Compute and Cloud LLC",
+      "location": "Dallas TX",
+      "url": "https://northmark.wd108.myworkdayjobs.com/NMS/job/Dallas-TX/Sr-Mechanical-Engineer---Turbines--HRSG----BOP-Thermal-Engineer--PE-_R13475-1"
+    },
+    {
+      "id": "jobspipe:northmark:/job/Dallas-TX/Sr-Mechanical-Engineer---FEA-and-Thermal-Systems-Analysis--CFD-_R13469-1",
+      "title": "Sr. Mechanical Engineer, CFD and Acoustics",
+      "company": "NorthMark Compute and Cloud LLC",
+      "location": "Dallas TX",
+      "url": "https://northmark.wd108.myworkdayjobs.com/NMS/job/Dallas-TX/Sr-Mechanical-Engineer---FEA-and-Thermal-Systems-Analysis--CFD-_R13469-1"
+    },
+    {
+      "id": "jobspipe:northmark:/job/Dallas-TX/Sr-Mechanical-Engineer---Process-and-Piping--PE-_R13474-1",
+      "title": "Sr. Mechanical Engineer, Grey Space Engineering",
+      "company": "NorthMark Compute and Cloud LLC",
+      "location": "Dallas TX",
+      "url": "https://northmark.wd108.myworkdayjobs.com/NMS/job/Dallas-TX/Sr-Mechanical-Engineer---Process-and-Piping--PE-_R13474-1"
+    },
+    {
+      "id": "jobspipe:hargroveepc:/job/Pasadena-TX/Senior-Mechanical-Engineer_2026-001390",
+      "title": "Senior Mechanical Engineer",
+      "company": "Hargrove and Associates, Inc",
+      "location": "Pasadena, TX",
+      "url": "https://hargroveepc.wd12.myworkdayjobs.com/Hargrove_Careers/job/Pasadena-TX/Senior-Mechanical-Engineer_2026-001390"
+    },
+    {
+      "id": "jobspipe:4529370009",
+      "title": "Mechanical Engineer Support ",
+      "company": "Overwatch",
+      "location": "Midlothian, Texas, United States",
+      "url": "https://job-boards.greenhouse.io/overwatchcareers/jobs/4529370009"
+    },
+    {
+      "id": "jobspipe:8966782002",
+      "title": "Sr. Mechanical Engineer, Mechanisms (Starmind)",
+      "company": "SpaceX",
+      "location": "Bastrop, TX",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966782002?gh_jid=8966782002"
+    },
+    {
+      "id": "jobspipe:8966771002",
+      "title": "Mechanical Engineer, Mechanisms (Starmind)",
+      "company": "SpaceX",
+      "location": "Bastrop, TX",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966771002?gh_jid=8966771002"
+    },
+    {
+      "id": "jobspipe:11e42c0d-827e-4243-a8f1-96e3365a5c94",
+      "title": "Senior Mechanical Design Engineer - Power Systems",
+      "company": "OmniOn Power Inc.",
+      "location": "Plano, Texas, United States",
+      "url": "https://jobs.workable.com/view/3d94GLXMJihNGYh8SL23WG/senior-mechanical-design-engineer---power-systems-in-plano-at-omnion-power-inc."
+    },
+    {
+      "id": "jobspipe:b8548ee7-80dd-4590-8965-554d7cf80796",
+      "title": "Principal Mechanical Design Engineer",
+      "company": "OmniOn Power Inc.",
+      "location": "Plano, Texas, United States",
+      "url": "https://jobs.workable.com/view/oLc1grLLQnf8GqJ1bZsCEb/principal-mechanical-design-engineer-in-plano-at-omnion-power-inc."
+    },
+    {
+      "id": "jobspipe:90fceba7-4029-42e4-9e3c-cd8796f31087",
+      "title": "Mechanical Design Engineer",
+      "company": "Base Power Company",
+      "location": "Austin, TX",
+      "url": "https://jobs.ashbyhq.com/base-power/90fceba7-4029-42e4-9e3c-cd8796f31087"
+    },
+    {
+      "id": "jobspipe:e641d9b4-e30d-479d-a819-987d195b8cca",
+      "title": "Entry Level Mechanical Design Engineer (2026)",
+      "company": "ABCO Subsea, LLC",
+      "location": "Houston, Texas, United States",
+      "url": "https://jobs.workable.com/view/ur86Ckskjc3mWMV3L8peg9/entry-level-mechanical-design-engineer-(2026)-in-houston-at-abco-subsea%2C-llc"
+    },
+    {
+      "id": "jobspipe:southland:/job/San-Antonio-TX/Senior-Mechanical-Design-Engineer_R-1004402",
+      "title": "Senior Mechanical Design Engineer",
+      "company": "Southland Industries - Central",
+      "location": "San Antonio, TX",
+      "url": "https://southland.wd504.myworkdayjobs.com/External/job/San-Antonio-TX/Senior-Mechanical-Design-Engineer_R-1004402"
+    },
+    {
+      "id": "jobspipe:southland:/job/Waco-TX/Sr-Mechanical-Design-Engineer_R-1004890-1",
+      "title": "Sr Mechanical Design Engineer",
+      "company": "Southland Industries - Central",
+      "location": "Waco, TX",
+      "url": "https://southland.wd504.myworkdayjobs.com/External/job/Waco-TX/Sr-Mechanical-Design-Engineer_R-1004890-1"
+    },
+    {
+      "id": "jobspipe:d251bed3-f0eb-4b6f-982c-16a34953219a",
+      "title": "Senior Mechanical Design Engineer, Mechanisms",
+      "company": "9 Mothers",
+      "location": "Austin",
+      "url": "https://jobs.ashbyhq.com/9-mothers/d251bed3-f0eb-4b6f-982c-16a34953219a"
+    },
+    {
+      "id": "jobspipe:xenergy:/job/Houston-TX/Mechanical-Design-Engineer_R101443",
+      "title": "Mechanical Design Engineer",
+      "company": "X-Energy, LLC",
+      "location": "Houston, TX",
+      "url": "https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Houston-TX/Mechanical-Design-Engineer_R101443"
+    },
+    {
+      "id": "jobspipe:8966766002",
+      "title": "Sr. Mechanical Engineer, Harnessing & Avionics (Starmind)",
+      "company": "SpaceX",
+      "location": "Bastrop, TX",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966766002?gh_jid=8966766002"
+    },
+    {
+      "id": "jobspipe:8966759002",
+      "title": "Mechanical Engineer, Harnessing & Avionics (Starmind)",
+      "company": "SpaceX",
+      "location": "Bastrop, TX",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966759002?gh_jid=8966759002"
+    },
+    {
+      "id": "jobspipe:8966753002",
+      "title": "Sr. Mechanical Engineer, Dynamics & Satellite Structures (Starmind)",
+      "company": "SpaceX",
+      "location": "Bastrop, TX",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966753002?gh_jid=8966753002"
+    },
+    {
+      "id": "jobspipe:8966394002",
+      "title": "Mechanical Engineer, Dynamics & Satellite Structures (Starmind)",
+      "company": "SpaceX",
+      "location": "Bastrop, TX",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966394002?gh_jid=8966394002"
+    },
+    {
+      "id": "jobspipe:8966392002",
+      "title": "Sr. Mechanical Engineer, Compute & Packaging (Starmind)",
+      "company": "SpaceX",
+      "location": "Bastrop, TX",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966392002?gh_jid=8966392002"
+    },
+    {
+      "id": "jobspipe:8966138002",
+      "title": "Mechanical Engineer, Compute & Packaging (Starmind)",
+      "company": "SpaceX",
+      "location": "Bastrop, TX",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966138002?gh_jid=8966138002"
+    },
+    {
+      "id": "jobspipe:fb8095f1-4a3d-4801-9739-5dda4a85c1db",
+      "title": "Electromechanical Engineer",
+      "company": "TerraFirma",
+      "location": "Robot Ranch (Austin, TX)",
+      "url": "https://jobs.ashbyhq.com/TerraFirma-Inc/fb8095f1-4a3d-4801-9739-5dda4a85c1db"
+    },
+    {
+      "id": "jobspipe:careers.bv.com:1433635133",
+      "title": "Staff Mechanical Engineer - Industrial Water",
+      "company": "Black & Veatch",
+      "location": "Dallas, TX, US",
+      "url": "https://careers.bv.com/job/Overland-Park-Staff-Mechanical-Engineer-Industrial-Water-KS-66062/1433635133/"
+    },
+    {
+      "id": "jobspipe:utaustin:/job/AUSTIN-TX/Thermal-Mechanical-Modeling-Engineer_R_00043841",
+      "title": "Thermal Mechanical Engineer, Texas Institute for Electronics",
+      "company": "The University of Texas at Austin",
+      "location": "AUSTIN, TX",
+      "url": "https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/AUSTIN-TX/Thermal-Mechanical-Modeling-Engineer_R_00043841"
+    },
+    {
+      "id": "jobspipe:fa-evax-saasfaprod1.fa.ocs:171875",
+      "title": "Mechanical Engineer",
+      "company": "IHG",
+      "location": "San Antonio, TX, US",
+      "url": "https://fa-evax-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/171875"
+    },
+    {
+      "id": "jobspipe:6266320004",
+      "title": "Staff Mechanical Engineer – Torso",
+      "company": "Apptronik",
+      "location": "Austin, TX",
+      "url": "https://boards.greenhouse.io/apptronik/jobs/6266320004?gh_jid=6266320004"
+    },
+    {
+      "id": "jobspipe:4515514009",
+      "title": "Associate Mechanical Engineer - LV Switchboard Product Design",
+      "company": "Electronic Power Design",
+      "location": "Houston, TX",
+      "url": "https://job-boards.greenhouse.io/electronicpowerdesign/jobs/4515514009"
+    },
+    {
+      "id": "jobspipe:4515503009",
+      "title": "Mechanical Engineer - LV Switchboard Product Design",
+      "company": "Electronic Power Design",
+      "location": "Houston, TX",
+      "url": "https://job-boards.greenhouse.io/electronicpowerdesign/jobs/4515503009"
+    },
+    {
+      "id": "jobspipe:careers2-quanta:22076",
+      "title": "Mechanical Engineer III",
+      "company": "Quanta Power Solutions, LLC",
+      "location": "San Antonio, TX, US",
+      "url": "https://careers2-quanta.icims.com/jobs/22076/mechanical-engineer-iii/job"
+    },
+    {
+      "id": "jobspipe:careers2-quanta:21119",
+      "title": "Mechanical Engineer, Sr",
+      "company": "Quanta Power Solutions, LLC",
+      "location": "Amarillo, TX, US",
+      "url": "https://careers2-quanta.icims.com/jobs/21119/mechanical-engineer%2c-sr/job"
+    },
+    {
+      "id": "jobspipe:careers2-quanta:21086",
+      "title": "Mechanical Engineer III",
+      "company": "Quanta Power Solutions, LLC",
+      "location": "Amarillo, TX, US",
+      "url": "https://careers2-quanta.icims.com/jobs/21086/mechanical-engineer-iii/job"
+    },
+    {
+      "id": "jobspipe:careers2-quanta:22081",
+      "title": "Mechanical Engineer, Sr",
+      "company": "Quanta Power Solutions, LLC",
+      "location": "San Antonio, TX, US",
+      "url": "https://careers2-quanta.icims.com/jobs/22081/mechanical-engineer%2c-sr/job"
+    },
+    {
+      "id": "jobspipe:ebcs.fa.em2:45891",
+      "title": "Mechanical Engineer",
+      "company": "Arcadis",
+      "location": "Dallas, TX, US",
+      "url": "https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45891"
+    },
+    {
+      "id": "jobspipe:ebcs.fa.em2:45890",
+      "title": "Senior Mechanical Engineer",
+      "company": "Arcadis",
+      "location": "Dallas, TX, US",
+      "url": "https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45890"
+    },
+    {
+      "id": "jobspipe:hbbq.fa.us2:5030",
+      "title": "Offshore/Mechanical Engineer",
+      "company": "American Bureau of Shipping",
+      "location": "Spring, TX, US",
+      "url": "https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5030"
+    },
+    {
+      "id": "jobspipe:4674374",
+      "title": "Mechanical Engineer II",
+      "company": "Knight Aerospace Careers",
+      "location": "Main Office",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4674374"
+    },
+    {
+      "id": "jobspipe:southland:/job/Corpus-Christi-TX/Senior-Design-Engineer--Mechanical_R-2000175",
+      "title": "Senior Design Engineer- Mechanical",
+      "company": "Southland Industries - Central",
+      "location": "Corpus Christi, TX",
+      "url": "https://southland.wd504.myworkdayjobs.com/External/job/Corpus-Christi-TX/Senior-Design-Engineer--Mechanical_R-2000175"
+    },
+    {
+      "id": "jobspipe:southland:/job/Haltom-City-TX/Design-Engineer-I---Mechanical_R-2000122",
+      "title": "Design Engineer I - Mechanical",
+      "company": "Southland Industries - Central",
+      "location": "Haltom City, TX",
+      "url": "https://southland.wd504.myworkdayjobs.com/External/job/Haltom-City-TX/Design-Engineer-I---Mechanical_R-2000122"
+    },
+    {
+      "id": "jobspipe:esab:/job/Denton-Texas-USA/Design-Engineer_R0026768",
+      "title": "Design Engineer",
+      "company": "The ESAB Group Inc.",
+      "location": "Denton, Texas, USA",
+      "url": "https://esab.wd5.myworkdayjobs.com/esabcareers/job/Denton-Texas-USA/Design-Engineer_R0026768"
+    },
+    {
+      "id": "jobspipe:careers.bv.com:1449602433",
+      "title": "Registered Mechanical Engineer - Pipe Stress (FLNG)",
+      "company": "Black & Veatch",
+      "location": "Houston, TX, US",
+      "url": "https://careers.bv.com/job/Overland-Park-Registered-Mechanical-Engineer-Pipe-Stress-%28FLNG%29-KS-66062/1449602433/"
+    },
+    {
+      "id": "jobspipe:jobs-offshore.hanwhaocean.com:1441294700",
+      "title": "Principal Mechanical Engineer [HOU]",
+      "company": "Hanwha Ocean Energy Plant Unit",
+      "location": "Houston, TX, US",
+      "url": "https://jobs-offshore.hanwhaocean.com/job/Houston-Principal-Mechanical-Engineer-HOU-TX-77079/1441294700/"
+    },
+    {
+      "id": "jobspipe:744000161888129",
+      "title": "Mechanical Engineer (Onsite)",
+      "company": "Smiths Group",
+      "location": "Pasadena, TX, United States",
+      "url": "https://jobs.smartrecruiters.com/SmithsGroup2/744000161888129"
+    },
+    {
+      "id": "jobspipe:744000161594109",
+      "title": "Mechanical Engineer, Data Centers - Remote (U.S.)",
+      "company": "AECOM",
+      "location": "Dallas, TX, United States",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000161594109"
+    },
+    {
+      "id": "jobspipe:4666109",
+      "title": "PRINCIPAL MECHANICAL ENGINEER-COMPRESSOR STATIONS",
+      "company": "Gulf Interstate",
+      "location": "Houston",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4666109"
+    },
+    {
+      "id": "jobspipe:744000161317256",
+      "title": "Mechanical Engineering Lead, Data Centers - Remote (U.S.)",
+      "company": "AECOM",
+      "location": "Dallas, TX, United States",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000161317256"
+    }
+  ]
+}

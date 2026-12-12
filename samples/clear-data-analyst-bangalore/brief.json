@@ -1,0 +1,499 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "The market for Data Analyst roles in Bangalore is currently competitive, with 24 employers advertising positions and 31 relevant postings from the last 30 days. Because zero postings disclose pay, you will need to rely on alternative sources to set a competitive salary for your ad. With steady activity across the month, timing your ad well will help you capture interest.",
+  "insights": [
+    {
+      "topic": "demand",
+      "finding": "There are 31 relevant postings found in Bangalore from the last 30 days, indicating steady competition for talent in this market.",
+      "evidence": "31 relevant postings found in Bangalore from the last 30 days.",
+      "confidence": "Medium",
+      "postings_behind_it": 31,
+      "posting_ids": [
+        "jobspipe:3743990017387156",
+        "jobspipe:/job/Bangalore-Area/Advanced-Data-Analyst--Configuration-Management_JR10464281",
+        "jobspipe:cisco:/job/Bangalore-India/Data-Analyst_2033732",
+        "jobspipe:firstam:/job/IND-Karnataka-Bangalore/Data-Analyst_R059858",
+        "jobspipe:8561753002",
+        "jobspipe:8472566",
+        "jobspipe:fortrea:/job/Bangalore/Clinical-Data-Analyst_265872",
+        "jobspipe:wasatchproperty:/job/MarketStar-Bangalore-India/Senior-Data-Analyst_R23113-1",
+        "jobspipe:citi:/job/Bangalore-Karnataka-India/Data-Analyst--MIS-and-Tableau-specialist_26978344",
+        "jobspipe:8456253",
+        "jobspipe:ec3b0e1d-c3ab-4f9f-ade6-2df8a76b1443",
+        "jobspipe:labcorp:/job/Bengaluru-India/Clinical-Data-Analyst-II_2636699",
+        "jobspipe:/job/Bangalore-Area/PM-Business-Data-Analyst---Single-Aisle-Programme_JR10463407",
+        "jobspipe:statestreet:/job/Bangalore-India/Product-Development-Data-Analyst-and-Client-Reporting-Specialist--Assistant-Vice-President_R-800570-1",
+        "jobspipe:labcorp:/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244",
+        "jobspipe:744000165074564",
+        "jobspipe:c6d3b167-4763-4710-921c-3c6c197742f8",
+        "jobspipe:svb:/job/Bangalore-India/Lead-Data-Analyst---Enterprise-Data---Analytics_25025-1",
+        "jobspipe:/job/Bangalore-SDC---Table-Space-Towers---Bangalore/R-R--Data-Analyst--Banking-Operations---Associate---Bangalore_777030WD",
+        "jobspipe:/job/Bangalore-SDC---Table-Space-Towers---Bangalore/R-R--Data-Analyst--Banking-Operations--Senior-Associate---Bangalore_777025WD",
+        "jobspipe:fa-evuf-saasfaprod1.fa.ocs:11443",
+        "jobspipe:744000164231039",
+        "jobspipe:fil:/job/FIL-Bengaluru-Office/Manager-Data-Analyst_J70717-1",
+        "jobspipe:southasiacareers.deloitte.com:59120044",
+        "jobspipe:careers.ey.com:1461226633",
+        "jobspipe:/job/Bangalore/Senior-Data-Analyst--Clinical---Claims---Manager_775388WD",
+        "jobspipe:careers.yash.com:1370423866",
+        "jobspipe:/job/Bangalore/Data-Analyst---Manager_775382WD",
+        "jobspipe:/job/Bangalore/GIS-Data-Analyst---Developer----Senior-Associate_775797WD",
+        "jobspipe:/job/Bangalore/Data-Analyst---Associate_771755WD",
+        "jobspipe:3m:/job/IN-BANGALORE/Data-Analyst-and-Auditor-Support---Environment-Health-and-Safety_R01173875"
+      ]
+    },
+    {
+      "topic": "recency",
+      "finding": "With 14 of 31 (45%) posted in the last 7 days and a median ad age of 8 days old, your ad will enter a market with recent and active listings.",
+      "evidence": "14 of 31 (45%) were posted in the last 7 days; the median ad is 8 days old.",
+      "confidence": "Medium",
+      "postings_behind_it": 31,
+      "posting_ids": [
+        "jobspipe:3743990017387156",
+        "jobspipe:/job/Bangalore-Area/Advanced-Data-Analyst--Configuration-Management_JR10464281",
+        "jobspipe:cisco:/job/Bangalore-India/Data-Analyst_2033732",
+        "jobspipe:firstam:/job/IND-Karnataka-Bangalore/Data-Analyst_R059858",
+        "jobspipe:8561753002",
+        "jobspipe:8472566",
+        "jobspipe:fortrea:/job/Bangalore/Clinical-Data-Analyst_265872",
+        "jobspipe:wasatchproperty:/job/MarketStar-Bangalore-India/Senior-Data-Analyst_R23113-1",
+        "jobspipe:citi:/job/Bangalore-Karnataka-India/Data-Analyst--MIS-and-Tableau-specialist_26978344",
+        "jobspipe:8456253",
+        "jobspipe:ec3b0e1d-c3ab-4f9f-ade6-2df8a76b1443",
+        "jobspipe:labcorp:/job/Bengaluru-India/Clinical-Data-Analyst-II_2636699",
+        "jobspipe:/job/Bangalore-Area/PM-Business-Data-Analyst---Single-Aisle-Programme_JR10463407",
+        "jobspipe:statestreet:/job/Bangalore-India/Product-Development-Data-Analyst-and-Client-Reporting-Specialist--Assistant-Vice-President_R-800570-1",
+        "jobspipe:labcorp:/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244",
+        "jobspipe:744000165074564",
+        "jobspipe:c6d3b167-4763-4710-921c-3c6c197742f8",
+        "jobspipe:svb:/job/Bangalore-India/Lead-Data-Analyst---Enterprise-Data---Analytics_25025-1",
+        "jobspipe:/job/Bangalore-SDC---Table-Space-Towers---Bangalore/R-R--Data-Analyst--Banking-Operations---Associate---Bangalore_777030WD",
+        "jobspipe:/job/Bangalore-SDC---Table-Space-Towers---Bangalore/R-R--Data-Analyst--Banking-Operations--Senior-Associate---Bangalore_777025WD",
+        "jobspipe:fa-evuf-saasfaprod1.fa.ocs:11443",
+        "jobspipe:744000164231039",
+        "jobspipe:fil:/job/FIL-Bengaluru-Office/Manager-Data-Analyst_J70717-1",
+        "jobspipe:southasiacareers.deloitte.com:59120044",
+        "jobspipe:careers.ey.com:1461226633",
+        "jobspipe:/job/Bangalore/Senior-Data-Analyst--Clinical---Claims---Manager_775388WD",
+        "jobspipe:careers.yash.com:1370423866",
+        "jobspipe:/job/Bangalore/Data-Analyst---Manager_775382WD",
+        "jobspipe:/job/Bangalore/GIS-Data-Analyst---Developer----Senior-Associate_775797WD",
+        "jobspipe:/job/Bangalore/Data-Analyst---Associate_771755WD",
+        "jobspipe:3m:/job/IN-BANGALORE/Data-Analyst-and-Auditor-Support---Environment-Health-and-Safety_R01173875"
+      ]
+    },
+    {
+      "topic": "employers",
+      "finding": "There are 24 named employers hiring, led by PwC (6), Airbus (2), and IPL Labcorp Laboratories India Private Limited (2), so your job ad needs to stand out against these active competitors.",
+      "evidence": "24 named employers are hiring. Most ads: PwC (6), Airbus (2), IPL Labcorp Laboratories India Private Limited (2), The Nielsen Company (1), Cisco Systems (India) Private Limited (1).",
+      "confidence": "Medium",
+      "postings_behind_it": 31,
+      "posting_ids": [
+        "jobspipe:3743990017387156",
+        "jobspipe:/job/Bangalore-Area/Advanced-Data-Analyst--Configuration-Management_JR10464281",
+        "jobspipe:cisco:/job/Bangalore-India/Data-Analyst_2033732",
+        "jobspipe:firstam:/job/IND-Karnataka-Bangalore/Data-Analyst_R059858",
+        "jobspipe:8561753002",
+        "jobspipe:8472566",
+        "jobspipe:fortrea:/job/Bangalore/Clinical-Data-Analyst_265872",
+        "jobspipe:wasatchproperty:/job/MarketStar-Bangalore-India/Senior-Data-Analyst_R23113-1",
+        "jobspipe:citi:/job/Bangalore-Karnataka-India/Data-Analyst--MIS-and-Tableau-specialist_26978344",
+        "jobspipe:8456253",
+        "jobspipe:ec3b0e1d-c3ab-4f9f-ade6-2df8a76b1443",
+        "jobspipe:labcorp:/job/Bengaluru-India/Clinical-Data-Analyst-II_2636699",
+        "jobspipe:/job/Bangalore-Area/PM-Business-Data-Analyst---Single-Aisle-Programme_JR10463407",
+        "jobspipe:statestreet:/job/Bangalore-India/Product-Development-Data-Analyst-and-Client-Reporting-Specialist--Assistant-Vice-President_R-800570-1",
+        "jobspipe:labcorp:/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244",
+        "jobspipe:744000165074564",
+        "jobspipe:c6d3b167-4763-4710-921c-3c6c197742f8",
+        "jobspipe:svb:/job/Bangalore-India/Lead-Data-Analyst---Enterprise-Data---Analytics_25025-1",
+        "jobspipe:/job/Bangalore-SDC---Table-Space-Towers---Bangalore/R-R--Data-Analyst--Banking-Operations---Associate---Bangalore_777030WD",
+        "jobspipe:/job/Bangalore-SDC---Table-Space-Towers---Bangalore/R-R--Data-Analyst--Banking-Operations--Senior-Associate---Bangalore_777025WD",
+        "jobspipe:fa-evuf-saasfaprod1.fa.ocs:11443",
+        "jobspipe:744000164231039",
+        "jobspipe:fil:/job/FIL-Bengaluru-Office/Manager-Data-Analyst_J70717-1",
+        "jobspipe:southasiacareers.deloitte.com:59120044",
+        "jobspipe:careers.ey.com:1461226633",
+        "jobspipe:/job/Bangalore/Senior-Data-Analyst--Clinical---Claims---Manager_775388WD",
+        "jobspipe:careers.yash.com:1370423866",
+        "jobspipe:/job/Bangalore/Data-Analyst---Manager_775382WD",
+        "jobspipe:/job/Bangalore/GIS-Data-Analyst---Developer----Senior-Associate_775797WD",
+        "jobspipe:/job/Bangalore/Data-Analyst---Associate_771755WD",
+        "jobspipe:3m:/job/IN-BANGALORE/Data-Analyst-and-Auditor-Support---Environment-Health-and-Safety_R01173875"
+      ]
+    },
+    {
+      "topic": "pay_disclosure",
+      "finding": "Since 0 of 31 (0%) postings disclose pay, you must look outside these job ads to determine the right compensation for your posting.",
+      "evidence": "0 of 31 (0%) postings disclose pay; 0 of those are usable.",
+      "confidence": "Medium",
+      "postings_behind_it": 31,
+      "posting_ids": [
+        "jobspipe:3743990017387156",
+        "jobspipe:/job/Bangalore-Area/Advanced-Data-Analyst--Configuration-Management_JR10464281",
+        "jobspipe:cisco:/job/Bangalore-India/Data-Analyst_2033732",
+        "jobspipe:firstam:/job/IND-Karnataka-Bangalore/Data-Analyst_R059858",
+        "jobspipe:8561753002",
+        "jobspipe:8472566",
+        "jobspipe:fortrea:/job/Bangalore/Clinical-Data-Analyst_265872",
+        "jobspipe:wasatchproperty:/job/MarketStar-Bangalore-India/Senior-Data-Analyst_R23113-1",
+        "jobspipe:citi:/job/Bangalore-Karnataka-India/Data-Analyst--MIS-and-Tableau-specialist_26978344",
+        "jobspipe:8456253",
+        "jobspipe:ec3b0e1d-c3ab-4f9f-ade6-2df8a76b1443",
+        "jobspipe:labcorp:/job/Bengaluru-India/Clinical-Data-Analyst-II_2636699",
+        "jobspipe:/job/Bangalore-Area/PM-Business-Data-Analyst---Single-Aisle-Programme_JR10463407",
+        "jobspipe:statestreet:/job/Bangalore-India/Product-Development-Data-Analyst-and-Client-Reporting-Specialist--Assistant-Vice-President_R-800570-1",
+        "jobspipe:labcorp:/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244",
+        "jobspipe:744000165074564",
+        "jobspipe:c6d3b167-4763-4710-921c-3c6c197742f8",
+        "jobspipe:svb:/job/Bangalore-India/Lead-Data-Analyst---Enterprise-Data---Analytics_25025-1",
+        "jobspipe:/job/Bangalore-SDC---Table-Space-Towers---Bangalore/R-R--Data-Analyst--Banking-Operations---Associate---Bangalore_777030WD",
+        "jobspipe:/job/Bangalore-SDC---Table-Space-Towers---Bangalore/R-R--Data-Analyst--Banking-Operations--Senior-Associate---Bangalore_777025WD",
+        "jobspipe:fa-evuf-saasfaprod1.fa.ocs:11443",
+        "jobspipe:744000164231039",
+        "jobspipe:fil:/job/FIL-Bengaluru-Office/Manager-Data-Analyst_J70717-1",
+        "jobspipe:southasiacareers.deloitte.com:59120044",
+        "jobspipe:careers.ey.com:1461226633",
+        "jobspipe:/job/Bangalore/Senior-Data-Analyst--Clinical---Claims---Manager_775388WD",
+        "jobspipe:careers.yash.com:1370423866",
+        "jobspipe:/job/Bangalore/Data-Analyst---Manager_775382WD",
+        "jobspipe:/job/Bangalore/GIS-Data-Analyst---Developer----Senior-Associate_775797WD",
+        "jobspipe:/job/Bangalore/Data-Analyst---Associate_771755WD",
+        "jobspipe:3m:/job/IN-BANGALORE/Data-Analyst-and-Auditor-Support---Environment-Health-and-Safety_R01173875"
+      ]
+    },
+    {
+      "topic": "skills",
+      "finding": "SQL (21), Python (15), Power BI (13), Tableau (12), and Excel (9) lead the most-requested skills out of 31 full job descriptions, so include these core technologies prominently in your requirements.",
+      "evidence": "Most-requested skills, by postings naming them: SQL (21), Python (15), Power BI (13), Tableau (12), Excel (9), ETL (9), AWS (8), Looker (6), Snowflake (6), Azure (6). Read from 31 full job descriptions.",
+      "confidence": "Medium",
+      "postings_behind_it": 28,
+      "posting_ids": [
+        "jobspipe:3743990017387156",
+        "jobspipe:/job/Bangalore-Area/Advanced-Data-Analyst--Configuration-Management_JR10464281",
+        "jobspipe:cisco:/job/Bangalore-India/Data-Analyst_2033732",
+        "jobspipe:firstam:/job/IND-Karnataka-Bangalore/Data-Analyst_R059858",
+        "jobspipe:8561753002",
+        "jobspipe:wasatchproperty:/job/MarketStar-Bangalore-India/Senior-Data-Analyst_R23113-1",
+        "jobspipe:citi:/job/Bangalore-Karnataka-India/Data-Analyst--MIS-and-Tableau-specialist_26978344",
+        "jobspipe:8456253",
+        "jobspipe:ec3b0e1d-c3ab-4f9f-ade6-2df8a76b1443",
+        "jobspipe:labcorp:/job/Bengaluru-India/Clinical-Data-Analyst-II_2636699",
+        "jobspipe:/job/Bangalore-Area/PM-Business-Data-Analyst---Single-Aisle-Programme_JR10463407",
+        "jobspipe:statestreet:/job/Bangalore-India/Product-Development-Data-Analyst-and-Client-Reporting-Specialist--Assistant-Vice-President_R-800570-1",
+        "jobspipe:labcorp:/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244",
+        "jobspipe:744000165074564",
+        "jobspipe:c6d3b167-4763-4710-921c-3c6c197742f8",
+        "jobspipe:svb:/job/Bangalore-India/Lead-Data-Analyst---Enterprise-Data---Analytics_25025-1",
+        "jobspipe:/job/Bangalore-SDC---Table-Space-Towers---Bangalore/R-R--Data-Analyst--Banking-Operations---Associate---Bangalore_777030WD",
+        "jobspipe:/job/Bangalore-SDC---Table-Space-Towers---Bangalore/R-R--Data-Analyst--Banking-Operations--Senior-Associate---Bangalore_777025WD",
+        "jobspipe:744000164231039",
+        "jobspipe:fil:/job/FIL-Bengaluru-Office/Manager-Data-Analyst_J70717-1",
+        "jobspipe:southasiacareers.deloitte.com:59120044",
+        "jobspipe:careers.ey.com:1461226633",
+        "jobspipe:/job/Bangalore/Senior-Data-Analyst--Clinical---Claims---Manager_775388WD",
+        "jobspipe:careers.yash.com:1370423866",
+        "jobspipe:/job/Bangalore/Data-Analyst---Manager_775382WD",
+        "jobspipe:/job/Bangalore/GIS-Data-Analyst---Developer----Senior-Associate_775797WD",
+        "jobspipe:/job/Bangalore/Data-Analyst---Associate_771755WD",
+        "jobspipe:3m:/job/IN-BANGALORE/Data-Analyst-and-Auditor-Support---Environment-Health-and-Safety_R01173875"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Data Analyst",
+    "salary_band": null,
+    "lead_skills": [
+      "SQL",
+      "Python",
+      "Power BI",
+      "Tableau",
+      "Excel"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "24 employers are advertising for the same profile in Bangalore.",
+  "run_notes": {
+    "clarifications": [],
+    "fetched": 31,
+    "relevant": 31,
+    "analysed": 31,
+    "searches": [
+      {
+        "attempt": 1,
+        "args": {
+          "max_days_old": 30,
+          "country": "in",
+          "title": "Data Analyst",
+          "where": "Bangalore"
+        },
+        "returned": 25,
+        "total_available": 31,
+        "error": null
+      },
+      {
+        "attempt": 1,
+        "args": {
+          "where": "Bangalore",
+          "max_days_old": 30,
+          "title": "Junior Data Analyst",
+          "country": "in"
+        },
+        "returned": 0,
+        "total_available": 0,
+        "error": null
+      },
+      {
+        "attempt": 1,
+        "args": {
+          "where": "Bangalore",
+          "max_days_old": 30,
+          "country": "in",
+          "title": "Senior Data Analyst"
+        },
+        "returned": 4,
+        "total_available": 4,
+        "error": null
+      },
+      {
+        "attempt": 1,
+        "args": {
+          "where": "Bangalore",
+          "page": 2,
+          "max_days_old": 30,
+          "country": "in",
+          "title": "Data Analyst"
+        },
+        "returned": 6,
+        "total_available": 31,
+        "error": null
+      }
+    ],
+    "assumptions": [],
+    "limitations": [
+      "Counts cover one source (JobsPipe, employer career sites only), not every job ad in the market.",
+      "Job ads show employer demand, not how many candidates exist, so the outlook is a proxy."
+    ],
+    "source": "JobsPipe, employer career sites only"
+  },
+  "evidence": [
+    {
+      "id": "jobspipe:3743990017387156",
+      "title": "Data Analyst I",
+      "company": "The Nielsen Company",
+      "location": "Bengaluru, India",
+      "url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017387156"
+    },
+    {
+      "id": "jobspipe:/job/Bangalore-Area/Advanced-Data-Analyst--Configuration-Management_JR10464281",
+      "title": "Advanced Data Analyst- Configuration Management",
+      "company": "Airbus",
+      "location": "Bangalore Area",
+      "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Advanced-Data-Analyst--Configuration-Management_JR10464281"
+    },
+    {
+      "id": "jobspipe:cisco:/job/Bangalore-India/Data-Analyst_2033732",
+      "title": "Data Analyst",
+      "company": "Cisco Systems (India) Private Limited",
+      "location": "Bangalore, India",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Data-Analyst_2033732"
+    },
+    {
+      "id": "jobspipe:firstam:/job/IND-Karnataka-Bangalore/Data-Analyst_R059858",
+      "title": "Data Analyst",
+      "company": "First American India Pvt Ltd",
+      "location": "IND, Karnataka, Bangalore",
+      "url": "https://firstam.wd1.myworkdayjobs.com/faicareers/job/IND-Karnataka-Bangalore/Data-Analyst_R059858"
+    },
+    {
+      "id": "jobspipe:8561753002",
+      "title": "Senior Analyst/Associate - Data Analyst",
+      "company": "Future Standard",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/futurestandard/jobs/8561753002"
+    },
+    {
+      "id": "jobspipe:8472566",
+      "title": "Data Analyst ",
+      "company": "Capco",
+      "location": "India - Bengaluru; India - Gurugram",
+      "url": "https://job-boards.greenhouse.io/capco/jobs/8472566"
+    },
+    {
+      "id": "jobspipe:fortrea:/job/Bangalore/Clinical-Data-Analyst_265872",
+      "title": "Clinical Data Analyst",
+      "company": "Fortrea",
+      "location": "Bangalore",
+      "url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Bangalore/Clinical-Data-Analyst_265872"
+    },
+    {
+      "id": "jobspipe:wasatchproperty:/job/MarketStar-Bangalore-India/Senior-Data-Analyst_R23113-1",
+      "title": "Senior Data Analyst",
+      "company": "LE017-1 Regalix India Pvt Ltd - Karnataka",
+      "location": "MarketStar Bangalore India",
+      "url": "https://wasatchproperty.wd1.myworkdayjobs.com/MarketStarCareers/job/MarketStar-Bangalore-India/Senior-Data-Analyst_R23113-1"
+    },
+    {
+      "id": "jobspipe:citi:/job/Bangalore-Karnataka-India/Data-Analyst--MIS-and-Tableau-specialist_26978344",
+      "title": "Data Analyst- MIS and Tableau specialist",
+      "company": "12542 Citicorp Services India Private Limited",
+      "location": "Bangalore Karnataka India",
+      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Bangalore-Karnataka-India/Data-Analyst--MIS-and-Tableau-specialist_26978344"
+    },
+    {
+      "id": "jobspipe:8456253",
+      "title": "Staff Data Analyst",
+      "company": "Truecaller",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/truecaller/jobs/8456253"
+    },
+    {
+      "id": "jobspipe:ec3b0e1d-c3ab-4f9f-ade6-2df8a76b1443",
+      "title": "Senior Data Analyst, Ingredients (6 Months Fixed Contract)",
+      "company": "Euromonitor",
+      "location": "TELECOMMUTE",
+      "url": "https://jobs.workable.com/view/vaUtEtsjjLF96VVUCYT7Fv/remote-senior-data-analyst%2C-ingredients-(6-months-fixed-contract)-in-bengaluru-at-euromonitor"
+    },
+    {
+      "id": "jobspipe:labcorp:/job/Bengaluru-India/Clinical-Data-Analyst-II_2636699",
+      "title": "Clinical Data Analyst II",
+      "company": "IPL Labcorp Laboratories India Private Limited",
+      "location": "Bengaluru India",
+      "url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Bengaluru-India/Clinical-Data-Analyst-II_2636699"
+    },
+    {
+      "id": "jobspipe:/job/Bangalore-Area/PM-Business-Data-Analyst---Single-Aisle-Programme_JR10463407",
+      "title": "PM Business Data Analyst - Single Aisle Programme",
+      "company": "Airbus",
+      "location": "Bangalore Area",
+      "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/PM-Business-Data-Analyst---Single-Aisle-Programme_JR10463407"
+    },
+    {
+      "id": "jobspipe:statestreet:/job/Bangalore-India/Product-Development-Data-Analyst-and-Client-Reporting-Specialist--Assistant-Vice-President_R-800570-1",
+      "title": "Product Development Data Analyst and Client Reporting Specialist, Assistant Vice President",
+      "company": "SS CORP SVCS MUMBAI PVT LTD",
+      "location": "Bangalore, India",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Product-Development-Data-Analyst-and-Client-Reporting-Specialist--Assistant-Vice-President_R-800570-1"
+    },
+    {
+      "id": "jobspipe:labcorp:/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244",
+      "title": "Intern - Associate Data Analyst",
+      "company": "IPL Labcorp Laboratories India Private Limited",
+      "location": "Bengaluru India",
+      "url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244"
+    },
+    {
+      "id": "jobspipe:744000165074564",
+      "title": "BI/Data Analyst - Power Platform",
+      "company": "Eurofins",
+      "location": "Bengaluru, KA, India",
+      "url": "https://jobs.smartrecruiters.com/Eurofins/744000165074564"
+    },
+    {
+      "id": "jobspipe:c6d3b167-4763-4710-921c-3c6c197742f8",
+      "title": "Data Analyst- Finance",
+      "company": "Paytm",
+      "location": "Bangalore, Karnataka",
+      "url": "https://jobs.lever.co/paytm/c6d3b167-4763-4710-921c-3c6c197742f8"
+    },
+    {
+      "id": "jobspipe:svb:/job/Bangalore-India/Lead-Data-Analyst---Enterprise-Data---Analytics_25025-1",
+      "title": "Lead Data Analyst – Enterprise Data & Analytics",
+      "company": "India Global Delivery Center",
+      "location": "Bangalore, India",
+      "url": "https://svb.wd5.myworkdayjobs.com/firstcitizensindia/job/Bangalore-India/Lead-Data-Analyst---Enterprise-Data---Analytics_25025-1"
+    },
+    {
+      "id": "jobspipe:/job/Bangalore-SDC---Table-Space-Towers---Bangalore/R-R--Data-Analyst--Banking-Operations---Associate---Bangalore_777030WD",
+      "title": "R&R_ Data Analyst- Banking Operations – Associate – Bangalore",
+      "company": "PwC",
+      "location": "Bangalore (SDC) - Table Space Towers - Bangalore",
+      "url": "https://pwc.wd3.myworkdayjobs.com/CRM_Experienced_Careers_Site/job/Bangalore-SDC---Table-Space-Towers---Bangalore/R-R--Data-Analyst--Banking-Operations---Associate---Bangalore_777030WD"
+    },
+    {
+      "id": "jobspipe:/job/Bangalore-SDC---Table-Space-Towers---Bangalore/R-R--Data-Analyst--Banking-Operations--Senior-Associate---Bangalore_777025WD",
+      "title": "R&R_ Data Analyst -Banking Operations  Senior Associate – Bangalore",
+      "company": "PwC",
+      "location": "Bangalore (SDC) - Table Space Towers - Bangalore",
+      "url": "https://pwc.wd3.myworkdayjobs.com/CRM_Experienced_Careers_Site/job/Bangalore-SDC---Table-Space-Towers---Bangalore/R-R--Data-Analyst--Banking-Operations--Senior-Associate---Bangalore_777025WD"
+    },
+    {
+      "id": "jobspipe:fa-evuf-saasfaprod1.fa.ocs:11443",
+      "title": "Senior Executive - Data Analyst",
+      "company": "Startek®",
+      "location": "Bangalore, Karnataka, IN",
+      "url": "https://fa-evuf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11443"
+    },
+    {
+      "id": "jobspipe:744000164231039",
+      "title": "Data Analyst",
+      "company": "Smiths Group",
+      "location": "Bengaluru, KA, India",
+      "url": "https://jobs.smartrecruiters.com/SmithsGroup2/744000164231039"
+    },
+    {
+      "id": "jobspipe:fil:/job/FIL-Bengaluru-Office/Manager-Data-Analyst_J70717-1",
+      "title": "Manager Data Analyst",
+      "company": "FRI FIL India Business and Research Services Private Limited",
+      "location": "FIL Bengaluru Office",
+      "url": "https://fil.wd3.myworkdayjobs.com/001/job/FIL-Bengaluru-Office/Manager-Data-Analyst_J70717-1"
+    },
+    {
+      "id": "jobspipe:southasiacareers.deloitte.com:59120044",
+      "title": "T&T | EAID| Engineering | Data Analyst | Consultant | Bangalore",
+      "company": "Deloitte",
+      "location": "Bengaluru, IN",
+      "url": "https://southasiacareers.deloitte.com/job/Bengaluru-T&T-EAID-Engineering-Data-Analyst-Consultant-Bangalore/59120044/"
+    },
+    {
+      "id": "jobspipe:careers.ey.com:1461226633",
+      "title": "Senior Associate-Resource Management-Data Analyst",
+      "company": "EY",
+      "location": "Bengaluru, KA, IN",
+      "url": "https://careers.ey.com/ey/job/Bengaluru-Senior-Associate-Resource-Management-Data-Analyst-KA-560048/1461226633/"
+    },
+    {
+      "id": "jobspipe:/job/Bangalore/Senior-Data-Analyst--Clinical---Claims---Manager_775388WD",
+      "title": "Senior Data Analyst, Clinical & Claims - Manager",
+      "company": "PwC",
+      "location": "Bangalore",
+      "url": "https://pwc.wd3.myworkdayjobs.com/CRM_Experienced_Careers_Site/job/Bangalore/Senior-Data-Analyst--Clinical---Claims---Manager_775388WD"
+    },
+    {
+      "id": "jobspipe:careers.yash.com:1370423866",
+      "title": "Sr. Data Analyst - Qliksense Job",
+      "company": "Yash Technologies",
+      "location": "Bangalore, KA, IN",
+      "url": "https://careers.yash.com/job/Bangalore-Sr_-Data-Analyst-Qliksense-Job-KA/1370423866/"
+    },
+    {
+      "id": "jobspipe:/job/Bangalore/Data-Analyst---Manager_775382WD",
+      "title": "Data Analyst - Manager",
+      "company": "PwC",
+      "location": "Bangalore",
+      "url": "https://pwc.wd3.myworkdayjobs.com/CRM_Experienced_Careers_Site/job/Bangalore/Data-Analyst---Manager_775382WD"
+    },
+    {
+      "id": "jobspipe:/job/Bangalore/GIS-Data-Analyst---Developer----Senior-Associate_775797WD",
+      "title": "GIS Data Analyst / Developer​ - Senior Associate",
+      "company": "PwC",
+      "location": "Bangalore",
+      "url": "https://pwc.wd3.myworkdayjobs.com/CRM_Experienced_Careers_Site/job/Bangalore/GIS-Data-Analyst---Developer----Senior-Associate_775797WD"
+    },
+    {
+      "id": "jobspipe:/job/Bangalore/Data-Analyst---Associate_771755WD",
+      "title": "Data Analyst - Associate",
+      "company": "PwC",
+      "location": "Bangalore",
+      "url": "https://pwc.wd3.myworkdayjobs.com/CRM_Experienced_Careers_Site/job/Bangalore/Data-Analyst---Associate_771755WD"
+    },
+    {
+      "id": "jobspipe:3m:/job/IN-BANGALORE/Data-Analyst-and-Auditor-Support---Environment-Health-and-Safety_R01173875",
+      "title": "Data Analyst and Auditor Support – Environment Health and Safety",
+      "company": "3M",
+      "location": "IN, BANGALORE",
+      "url": "https://3m.wd1.myworkdayjobs.com/Search/job/IN-BANGALORE/Data-Analyst-and-Auditor-Support---Environment-Health-and-Safety_R01173875"
+    }
+  ]
+}
