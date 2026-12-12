@@ -144,6 +144,11 @@ def hiring_outlook(
         )
     if employers >= MANY_EMPLOYERS:
         return "Competitive", f"{employers} employers are advertising for the same profile in {place}."
+    if total < min_postings:  # the search was cut short: few ads read is not few ads open
+        return "Competitive", (
+            f"A cautious default, not a finding: the search was cut short after {total} relevant "
+            f"postings in {place}, too few to rate this market."
+        )
     return "Favourable", f"Only {employers} named employers are competing for this profile in {place}."
 
 

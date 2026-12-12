@@ -131,7 +131,7 @@ flowchart TD
 | Outlook | Rule |
 |---|---|
 | Hard to fill | Fewer than 30 relevant ads even after widening, or 300 or more open ads for the role |
-| Competitive | 15 or more employers advertising |
+| Competitive | 15 or more employers advertising. Also the cautious default if searches failed before 30 relevant ads were read; the brief says so |
 | Favourable | Fewer than 15 employers |
 
 **Pay** uses the midpoint of each disclosed range, converted to a yearly figure. Estimated salaries, ranges wider than five to one, and other currencies are left out. A salary band needs at least five usable salaries.

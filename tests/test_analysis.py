@@ -102,12 +102,19 @@ def test_confidence_thresholds():
     assert confidence(19, 1) == "Low"
 
 
-def test_outlook_covers_each_level_and_ignores_failed_searches():
+def test_outlook_covers_each_level():
     assert hiring_outlook(5, 5, 4, 30, False, "X")[0] == "Hard to fill"
-    assert hiring_outlook(5, 5, 4, 30, True, "X")[0] == "Favourable"
     assert hiring_outlook(100, 400, 60, 30, False, "X")[0] == "Hard to fill"
     assert hiring_outlook(60, 60, 20, 30, False, "X")[0] == "Competitive"
     assert hiring_outlook(60, 60, 5, 30, False, "X")[0] == "Favourable"
+
+
+@pytest.mark.parametrize("found", [0, 5, 29])
+def test_a_search_cut_short_is_never_called_favourable(found):
+    outlook, reason = hiring_outlook(found, found, 4, 30, True, "X")
+    assert outlook == "Competitive" and "cut short" in reason
+    # Enough postings were read, so the failure does not change the rating.
+    assert hiring_outlook(30, 30, 4, 30, True, "X")[0] == "Favourable"
 
 
 def test_dates_that_are_missing_bad_or_in_the_future():
