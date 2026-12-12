@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talent Market Scout</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f7f7f4; --card: #ffffff; --ink: #1d2321; --soft: #5b6662; --line: #dcdfd9;
+    --accent: #0f6b57; --on-accent: #ffffff; --warn-bg: #fdf3dc; --warn-line: #e0b95c;
+    --good: #17684a; --mid: #8a5a00; --bad: #a3341f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141816; --card: #1d2320; --ink: #e9ede9; --soft: #a3aea9; --line: #343d39;
+      --accent: #6fcfb3; --on-accent: #10231d; --warn-bg: #2e2717; --warn-line: #8a6d2c;
+      --good: #7fd6ae; --mid: #e8bd6a; --bad: #f09a86;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 system-ui, sans-serif; }
+  main { max-width: 820px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.01em; }
+  h2 { font-size: 20px; margin: 32px 0 12px; }
+  p { margin: 0 0 12px; }
+  .soft { color: var(--soft); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px; margin-top: 24px; }
+  .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 560px) { .fields { grid-template-columns: 1fr; } }
+  label { display: block; font-weight: 600; font-size: 14px; }
+  input {
+    display: block; width: 100%; margin-top: 6px; padding: 10px 12px; font: inherit;
+    color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 7px;
+  }
+  button {
+    font: inherit; font-weight: 600; padding: 10px 18px; border-radius: 7px; cursor: pointer;
+    border: 1px solid var(--accent); background: var(--accent); color: var(--on-accent);
+  }
+  button.plain { background: transparent; color: var(--accent); }
+  button:disabled { opacity: .55; cursor: default; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  #questions { background: var(--warn-bg); border-color: var(--warn-line); }
+  #questions label { margin-top: 16px; }
+  #progress ol { margin: 0; padding-left: 22px; }
+  #progress li { color: var(--soft); }
+  #progress li:last-child { color: var(--ink); }
+  #error { border-color: var(--bad); color: var(--bad); }
+  .outlook { font-size: 18px; border-left: 4px solid var(--accent); padding-left: 14px; margin: 20px 0; }
+  .insight { border-top: 1px solid var(--line); padding: 16px 0; }
+  .tag { font-size: 13px; font-weight: 700; }
+  .High { color: var(--good); } .Medium { color: var(--mid); } .Low { color: var(--bad); }
+  details { font-size: 14px; margin-top: 4px; }
+  summary { cursor: pointer; color: var(--accent); }
+  details ul { max-height: 260px; overflow: auto; }
+  ul { margin: 8px 0; padding-left: 20px; }
+  a { color: var(--accent); overflow-wrap: anywhere; }
+  dl { margin: 0; } dt { font-weight: 600; margin-top: 12px; } dd { margin: 2px 0 0; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Talent Market Scout</h1>
+  <p class="soft">Enter a role and a place. You get a market brief built from live job ads, with the ads behind every figure.</p>
+
+  <form class="card" id="start">
+    <div class="fields">
+      <label>Role <input name="role" required minlength="2" maxlength="100" placeholder="Data Analyst" autocomplete="off"></label>
+      <label>Location <input name="location" maxlength="100" placeholder="Bangalore" autocomplete="off"></label>
+      <label>Seniority (optional) <input name="seniority" maxlength="100" placeholder="Senior" autocomplete="off"></label>
+      <label data-access-code>Access code <input name="code" type="password" autocomplete="off"></label>
+    </div>
+    <div class="actions"><button>Scout the market</button></div>
+  </form>
+
+  <form class="card" id="questions" hidden>
+    <strong>Before I search, I need to check</strong>
+    <div id="question-list"></div>
+    <div class="actions"><button>Continue</button></div>
+  </form>
+
+  <section class="card" id="progress" aria-live="polite" hidden>
+    <p><strong id="status"></strong></p>
+    <ol></ol>
+  </section>
+
+  <section class="card" id="error" role="alert" hidden></section>
+  <section id="brief" hidden></section>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const startForm = $("start"), questionForm = $("questions");
+let threadId = null, busy = false;
+
+// Job ads are untrusted text, so everything is added as text, never as HTML.
+function el(tag, props = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+}
+
+function setBusy(on, status) {
+  busy = on;
+  document.querySelectorAll("button").forEach((b) => (b.disabled = on));
+  if (status) $("status").textContent = status;
+}
+
+function showError(message) {
+  $("error").textContent = message;
+  $("error").hidden = false;
+  $("status").textContent = "Stopped";
+}
+
+async function send(path, body) {
+  $("error").hidden = true;
+  $("progress").hidden = false;
+  setBusy(true, "Working. This usually takes one to two minutes.");
+  let finished = false;
+  try {
+    const response = await fetch(path, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-Access-Code": encodeURIComponent(startForm.elements.code.value) },
+      body: JSON.stringify(body),
+    });
+    if (!response.ok) {
+      const detail = (await response.json().catch(() => ({}))).detail;
+      throw new Error(typeof detail === "string" ? detail : "Please check the form and try again.");
+    }
+    const reader = response.body.pipeThrough(new TextDecoderStream()).getReader();
+    let buffer = "";
+    for (;;) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buffer += value;
+      const lines = buffer.split("\n");
+      buffer = lines.pop();
+      for (const line of lines) if (line) finished = handle(JSON.parse(line)) || finished;
+    }
+    if (!finished) throw new Error("The connection closed before the brief was ready. Please try again.");
+  } catch (error) {
+    showError(error instanceof TypeError ? "Could not reach the server. Please try again." : error.message);
+    return false;
+  } finally {
+    setBusy(false);
+  }
+  return true;
+}
+
+// Returns true for events that end this part of the run.
+function handle(event) {
+  if (event.type === "started") threadId = event.thread_id;
+  if (event.type === "progress") $("progress").querySelector("ol").append(el("li", { textContent: event.message }));
+  if (event.type === "questions") { showQuestions(event.questions); return true; }
+  if (event.type === "error") { showError(event.message); return true; }
+  if (event.type === "brief") { $("status").textContent = "Done"; showBrief(event.brief, event.markdown); return true; }
+  return false;
+}
+
+function showQuestions(questions) {
+  $("status").textContent = "Paused: waiting for your answer";
+  $("question-list").replaceChildren(...questions.map((q) => el("label", { textContent: q }, el("input", { maxLength: 300, autocomplete: "off" }))));
+  questionForm.hidden = false;
+  questionForm.querySelector("input").focus();
+}
+
+startForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  if (busy) return;
+  questionForm.hidden = true;
+  $("brief").hidden = true;
+  $("progress").querySelector("ol").replaceChildren();
+  send("/api/runs", {
+    role: startForm.elements.role.value, location: startForm.elements.location.value, seniority: startForm.elements.seniority.value || null,
+  });
+});
+
+questionForm.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  if (busy) return;
+  const answers = [...questionForm.querySelectorAll("input")].map((i) => i.value);
+  questionForm.hidden = true;
+  await send(`/api/runs/${threadId}/answers`, { answers });
+});
+
+function jobLink(job) {
+  const text = [job.title, job.company, job.location].filter(Boolean).join(", ");
+  const safe = /^https?:\/\//i.test(job.url || "");
+  return el("li", {}, safe ? el("a", { href: job.url, target: "_blank", rel: "noopener noreferrer", textContent: text }) : text);
+}
+
+function download(name, type, text) {
+  const link = el("a", { href: URL.createObjectURL(new Blob([text], { type })), download: name });
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+}
+
+function showBrief(brief, markdown) {
+  const jobs = new Map(brief.evidence.map((job) => [job.id, job]));
+  const rec = brief.recommendations, band = rec.salary_band, notes = brief.run_notes;
+  const money = (n) => n.toLocaleString("en-US");
+  const pay = band
+    ? `${band.currency} ${money(band.minimum)} to ${money(band.maximum)} a year, from ${band.based_on_postings} postings (${band.confidence} confidence)`
+    : "Not enough ads disclose pay to recommend a band";
+  const list = (items) => el("ul", {}, ...items.map((text) => el("li", { textContent: text })));
+  const entry = (term, value) => [el("dt", { textContent: term }), el("dd", {}, value)];
+
+  const json = el("button", { className: "plain", textContent: "Download JSON" });
+  json.onclick = () => download("brief.json", "application/json", JSON.stringify(brief, null, 2));
+  const md = el("button", { className: "plain", textContent: "Download Markdown" });
+  md.onclick = () => download("brief.md", "text/markdown", markdown);
+
+  $("brief").replaceChildren(
+    el("h2", { textContent: `${brief.role}, ${brief.location}` }),
+    el("p", { textContent: brief.summary }),
+    el("p", { className: "outlook" }, el("strong", { textContent: `${brief.hiring_outlook}. ` }), brief.outlook_reason),
+    el("h2", { textContent: "Recommendations" }),
+    el("dl", {},
+      ...entry("Job title", rec.job_title),
+      ...entry("Salary band", pay),
+      ...entry("Lead with these skills", rec.lead_skills.join(", ") || "Not enough evidence")),
+    el("h2", { textContent: "Insights" }),
+    ...brief.insights.map((insight) => el("div", { className: "insight" },
+      el("p", { textContent: insight.finding }),
+      el("span", { className: `tag ${insight.confidence}`, textContent: `${insight.confidence} confidence` }),
+      el("details", {},
+        el("summary", { textContent: `Show the ${insight.postings_behind_it} postings behind this` }),
+        el("ul", {}, ...insight.posting_ids.map((id) => jobs.get(id)).filter(Boolean).map(jobLink))))),
+    el("h2", { textContent: "Run notes" }),
+    el("dl", {},
+      ...entry("Postings", `${notes.fetched} fetched, ${notes.relevant} relevant, ${notes.analysed} analysed for skills`),
+      ...entry("Questions asked", notes.clarifications.length
+        ? list(notes.clarifications.map((c) => `${c.question} ${c.answer || "(no answer)"}`)) : "None, the request was clear"),
+      ...entry("Searches", list(notes.searches.map((s) =>
+        `"${s.args.title}", ${s.args.where || "whole country"}, page ${s.args.page || 1}: ` +
+        (s.error ? `failed, ${s.error}` : `${s.returned} of ${s.total_available ?? "unknown"} returned`)))),
+      ...entry("Assumptions", notes.assumptions.length ? list(notes.assumptions) : "None"),
+      ...entry("Limitations", list(notes.limitations)),
+      ...entry("Source", notes.source)),
+    el("div", { className: "actions" }, json, md));
+  $("brief").hidden = false;
+  $("brief").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+}
+</script>
+</body>
+</html>
